@@ -72,7 +72,7 @@ final class NumberExpressionFunctionMin<C extends ExpressionEvaluationContext> e
         }
 
         if (null == min) {
-            throw new IllegalArgumentException("Expected at least one number");
+            throw new IllegalArgumentException("Missing number(s)");
         }
 
         return min;

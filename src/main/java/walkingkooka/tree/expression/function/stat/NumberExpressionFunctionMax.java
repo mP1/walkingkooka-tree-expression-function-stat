@@ -75,7 +75,7 @@ final class NumberExpressionFunctionMax<C extends ExpressionEvaluationContext> e
         }
 
         if (null == max) {
-            throw new IllegalArgumentException("Expected at least one number");
+            throw new IllegalArgumentException("Missing number(s)");
         }
 
         return max;
